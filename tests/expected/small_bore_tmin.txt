@@ -1,0 +1,3 @@
+DN 20: pressure 0.38 mm, 20.2 yr | required 1.80 mm,  6.0 yr
+DN 25: pressure 0.48 mm, 16.2 yr | required 1.80 mm,  3.0 yr
+DN 50: pressure 0.86 mm, 23.4 yr | required 1.80 mm, 14.0 yr
